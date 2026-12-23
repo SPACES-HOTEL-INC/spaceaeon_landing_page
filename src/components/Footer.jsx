@@ -62,8 +62,7 @@ export default function Footer() {
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-ink/70">
-              Spaceaeon is a premium multi-vertical space ecosystem — connecting guests with
-              remarkable stays and empowering hosts to monetize their spaces at scale.
+              Spaceaeon — Your stay, made easy and convenient.
             </p>
             <div className="mt-5 flex items-center gap-2.5">
               {SOCIALS.map(({ Icon, label }) => (

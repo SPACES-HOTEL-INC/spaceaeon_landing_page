@@ -12,11 +12,10 @@ export default function FinalCTA() {
             Join the Spaceaeon ecosystem
           </span>
           <h2 className="mt-5 font-display text-[var(--fs-h2)] font-extrabold leading-tight">
-            Your next extraordinary space starts here
+            An amazing stay begins with Spaceaeon.
           </h2>
           <p className="mt-4 text-white/80">
-            Whether you're planning a getaway or preparing to list your property, Spaceaeon
-            brings every premium space within reach.
+            Your stay, made easy and convenient—anywhere in the world.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <a

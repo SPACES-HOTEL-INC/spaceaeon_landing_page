@@ -33,13 +33,11 @@ export default function Hero() {
             <span className="block text-gradient-navy">multi-vertical space ecosystem</span>
           </h1>
           <h2 className="mx-auto mt-6 max-w-3xl font-display text-[var(--fs-display)] font-extrabold leading-[1.05] text-ink">
-            One ecosystem for every kind of
-            <span className="text-gradient-navy"> extraordinary space</span>
+            An amazing stay begins with Spaceaeon — your stay, made easy and convenient.
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-[var(--fs-lead)] text-ink/70">
-            Spaceaeon unifies Stays, Shortlets, Villas, Event Spaces, and Resorts into a single
-            premium marketplace — where guests discover remarkable places and hosts turn property
-            into predictable income.
+            Discover verified stays, shortlets, villas, event spaces, and resorts in one seamless
+            marketplace for guests and hosts around the world.
           </p>
         </div>
 

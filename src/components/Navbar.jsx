@@ -24,8 +24,8 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled ? 'glass border-b border-line shadow-[0_4px_20px_rgba(11,31,77,0.06)]' : 'bg-transparent'
+      className={`fixed inset-x-0 top-0 z-50 border-b border-line bg-white transition-all duration-300 ${
+        scrolled ? 'shadow-[0_4px_20px_rgba(11,31,77,0.06)]' : ''
       }`}
     >
       <nav className="mx-auto flex max-w-8xl items-center justify-between px-5 py-3.5 sm:px-8 lg:px-12">
@@ -50,14 +50,14 @@ export default function Navbar() {
         {/* Right CTAs */}
         <div className="hidden items-center gap-3 lg:flex">
           <a
-            href={routes.client.login}
-            className="rounded-xl px-4 py-2.5 text-sm font-semibold text-navy transition-colors hover:bg-navy-tint"
+            href={routes.client.explore}
+            className="inline-flex min-h-11 items-center justify-center rounded-full bg-navy-tint px-5 py-2.5 text-sm font-semibold text-navy transition-colors hover:bg-navy-100"
           >
-            Sign In
+            Get Started
           </a>
           <a
             href={routes.host.registration}
-            className="group inline-flex items-center gap-1.5 rounded-xl bg-navy px-5 py-2.5 text-sm font-semibold text-white shadow-[0_8px_20px_rgba(0,51,173,0.28)] transition-all hover:bg-navy-700 hover:shadow-[0_12px_28px_rgba(0,51,173,0.36)]"
+            className="group inline-flex min-h-11 items-center justify-center gap-1.5 rounded-full bg-navy px-5 py-2.5 text-sm font-semibold text-white shadow-[0_8px_20px_rgba(0,51,173,0.28)] transition-all hover:bg-navy-700 hover:shadow-[0_12px_28px_rgba(0,51,173,0.36)]"
           >
             List Your Space
             <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -94,14 +94,14 @@ export default function Navbar() {
           ))}
           <div className="grid grid-cols-2 gap-3 pt-3">
             <a
-              href={routes.client.login}
-              className="rounded-xl border border-line px-4 py-3 text-center text-sm font-semibold text-navy"
+              href={routes.client.explore}
+              className="inline-flex min-h-11 items-center justify-center rounded-full bg-navy-tint px-4 py-3 text-sm font-semibold text-navy"
             >
-              Sign In
+              Get Started
             </a>
             <a
               href={routes.host.registration}
-              className="rounded-xl bg-navy px-4 py-3 text-center text-sm font-semibold text-white"
+              className="inline-flex min-h-11 items-center justify-center rounded-full bg-navy px-4 py-3 text-sm font-semibold text-white"
             >
               List Your Space
             </a>

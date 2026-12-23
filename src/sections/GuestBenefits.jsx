@@ -1,6 +1,7 @@
 import { ShieldCheck, Lock, Gem, ArrowUpRight } from 'lucide-react';
 import { routes } from '../config/routes';
 import { useReveal } from '../hooks/useReveal';
+import BookingPreview from '../components/BookingPreview';
 
 const BENEFITS = [
   {
@@ -12,13 +13,13 @@ const BENEFITS = [
   {
     Icon: Lock,
     title: 'Secure Booking',
-    desc: 'Encrypted payments, transparent cancellation policies, and 24/7 guest support protect every step of your journey.',
+    desc: 'Fast, encrypted payments, transparent cancellation options, and 24/7 guest support protect every step of your booking.',
     tint: 'bg-navy-tint text-navy',
   },
   {
     Icon: Gem,
-    title: 'Curated Luxury Choice',
-    desc: 'From boutique shortlets to private villas and resorts — a hand-curated catalogue spanning five premium verticals.',
+    title: 'Seamless Global Experience',
+    desc: 'Book remarkable spaces across languages and cultures, with a consistent, intuitive experience wherever your travels take you.',
     tint: 'bg-gold-soft text-gold-dark',
   },
 ];
@@ -39,9 +40,7 @@ export default function GuestBenefits() {
               Book remarkable spaces with total confidence
             </h2>
             <p className="reveal mt-4 max-w-xl text-[var(--fs-lead)] text-ink/70" style={{ transitionDelay: '120ms' }}>
-              Spaceaeon is built around trust. Every listing is verified, every transaction is
-              secured, and every stay is backed by a support team that treats your experience
-              like the only one that matters.
+              Book a hotel reservation anywhere in the world in just a few taps. Spaceaeon delivers a seamless booking experience across languages and cultures—built with fast, secure payments from start to finish.
             </p>
 
             <div className="reveal mt-8 flex flex-wrap gap-3" style={{ transitionDelay: '180ms' }}>
@@ -80,6 +79,8 @@ export default function GuestBenefits() {
             ))}
           </div>
         </div>
+
+        <BookingPreview />
       </div>
     </section>
   );
